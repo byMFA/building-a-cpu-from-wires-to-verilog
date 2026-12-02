@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# Gowin tarafından üretilen dosyalar ve kişisel proje ayarları
+**/impl/
+*.gprj.user
+
+# Yerel derleme ve simülasyon çıktıları
+build/
+*.vvp
+*.vcd
+*.fst
