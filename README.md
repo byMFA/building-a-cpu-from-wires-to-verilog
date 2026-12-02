@@ -1,6 +1,6 @@
 # Building a CPU: From Wires to Verilog
 
-Turing Complete'te yaptığım işlemciyi burada paylaşıyorum.
+Turing Complete işlemcim ve 4 bit Verilog tasarımım.
 
 ## Turing Complete
 
@@ -26,4 +26,10 @@ Turing Complete'te yaptığım işlemciyi burada paylaşıyorum.
 </details>
 
 <img src="Turing_complet_cpu/conrad_ruse_olmak.jpeg" alt="Turing Complete tasarımım açıkken çektiğim fotoğraf" width="650">
+
+## Verilog
+
+### 4 bit
+
+Register, register bankası, ALU, veri yolu ve üst modül dosyaları [CPU_4bit](CPU_4bit/CPU_4bit/src) klasöründe. Gowin proje dosyası ve pin bağlantıları da bu sürümün içinde.
 

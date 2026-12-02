@@ -1,0 +1,16 @@
+<?xml version="1" encoding="UTF-8"?>
+<!DOCTYPE gowin-fpga-project>
+<Project>
+    <Template>FPGA</Template>
+    <Version>5</Version>
+    <Device name="GW1NR-9C" pn="GW1NR-LV9QN88PC6/I5">gw1nr9c-004</Device>
+    <FileList>
+        <File path="src/alu_4bit.v" type="file.verilog" enable="1"/>
+        <File path="src/control_unit_4bit.v" type="file.verilog" enable="1"/>
+        <File path="src/cpu_top_4bit.v" type="file.verilog" enable="1"/>
+        <File path="src/datapath_4bit.v" type="file.verilog" enable="1"/>
+        <File path="src/register_4bit.v" type="file.verilog" enable="1"/>
+        <File path="src/register_bank.v" type="file.verilog" enable="1"/>
+        <File path="src/CPU_4bit.cst" type="file.cst" enable="1"/>
+    </FileList>
+</Project>
