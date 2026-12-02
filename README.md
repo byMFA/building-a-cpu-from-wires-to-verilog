@@ -2,6 +2,8 @@
 
 Turing Complete'te yaptığım işlemciyi ve Verilog ile geliştirdiğim 4 bit ve 8 bit tasarımlarımı burada topluyorum.
 
+<img src="ppfoto.jpeg" alt="Breadboard üzerindeki devremle bir fotoğraf" width="480">
+
 ## Turing Complete
 
 İşlemcinin genel görünümü. Register, ALU ve koşul devrelerini görsel üzerinde işaretledim.
@@ -37,3 +39,6 @@ Register, register bankası, ALU, veri yolu ve üst modül dosyaları [CPU_4bit]
 
 [CPU_8bit](CPU_8bit/CPU_8bit/src) klasöründe 8 bit sürüm var. Bu sürümde dört register, ALU'nun iki girişini ayrı seçme ve işlem sonucunu register'a geri yazma bulunuyor. ALU'da toplama, çıkarma, AND ve OR işlemleri var. Kontrol sinyallerini dışarıdan veriyorum.
 
+## Tasarım notlarım
+
+[Genel tasarım görseli](CPU_genel_tasarim-1.jpg) ve [PDF notlarım](CPU_pdf_foto.pdf).
