@@ -1,44 +1,44 @@
 # Building a CPU: From Wires to Verilog
 
-Turing Complete'te yaptığım işlemciyi ve Verilog ile geliştirdiğim 4 bit ve 8 bit tasarımlarımı burada topluyorum.
+This repo contains the CPU I built in Turing Complete and my 4-bit and 8-bit Verilog designs.
 
-<img src="ppfoto.jpeg" alt="Breadboard üzerindeki devremle bir fotoğraf" width="480">
+<img src="ppfoto.jpeg" alt="Me with my circuit on a breadboard" width="480">
 
 ## Turing Complete
 
-İşlemcinin genel görünümü. Register, ALU ve koşul devrelerini görsel üzerinde işaretledim.
+An overview of the CPU, with the registers, ALU and condition logic marked.
 
-<img src="Turing_complet_cpu/turing_full.png" alt="Turing Complete işlemcimin genel görünümü" width="700">
+<img src="Turing_complet_cpu/turing_full.png" alt="Overview of my CPU in Turing Complete" width="700">
 
 <details>
-<summary>Parçaları daha yakından görmek için</summary>
+<summary>A closer look at the parts</summary>
 
-### Registerlar
+### Registers
 
-![Registerlar](Turing_complet_cpu/registerlar.png)
+![Registers](Turing_complet_cpu/registerlar.png)
 
 ### ALU
 
 ![ALU](Turing_complet_cpu/ALU.png)
 
-### Koşullar
+### Condition logic
 
-![Koşul devreleri](Turing_complet_cpu/conditionlar.png)
+![Condition logic](Turing_complet_cpu/conditionlar.png)
 
 </details>
 
-<img src="Turing_complet_cpu/conrad_ruse_olmak.jpeg" alt="Turing Complete tasarımım açıkken çektiğim fotoğraf" width="650">
+<img src="Turing_complet_cpu/conrad_ruse_olmak.jpeg" alt="Me with my Turing Complete design on screen" width="650">
 
 ## Verilog
 
-### 4 bit
+### 4-bit
 
-Register, register bankası, ALU, veri yolu ve üst modül dosyaları [CPU_4bit](CPU_4bit/CPU_4bit/src) klasöründe. Gowin proje dosyası ve pin bağlantıları da bu sürümün içinde.
+The register, register bank, ALU, datapath and top-level modules are in [CPU_4bit](CPU_4bit/CPU_4bit/src). The Gowin project file and pin assignments are also included in this version.
 
-### 8 bit
+### 8-bit
 
-[CPU_8bit](CPU_8bit/CPU_8bit/src) klasöründe 8 bit sürüm var. Bu sürümde dört register, ALU'nun iki girişini ayrı seçme ve işlem sonucunu register'a geri yazma bulunuyor. ALU'da toplama, çıkarma, AND ve OR işlemleri var. Kontrol sinyallerini dışarıdan veriyorum.
+The [CPU_8bit](CPU_8bit/CPU_8bit/src) folder contains the 8-bit version. It has four registers, lets me select each ALU input separately, and can write ALU results back to a register. The ALU supports addition, subtraction, AND and OR. I supply the control signals externally.
 
-## Tasarım notlarım
+## Design notes
 
-[Genel tasarım görseli](CPU_genel_tasarim-1.jpg) ve [PDF notlarım](CPU_pdf_foto.pdf).
+[Design overview](CPU_genel_tasarim-1.jpg) and [PDF notes](CPU_pdf_foto.pdf).
