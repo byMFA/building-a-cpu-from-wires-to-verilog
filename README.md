@@ -1,6 +1,6 @@
 # Building a CPU: From Wires to Verilog
 
-Turing Complete işlemcim ve 4 bit Verilog tasarımım.
+Turing Complete'te yaptığım işlemciyi ve Verilog ile geliştirdiğim 4 bit ve 8 bit tasarımlarımı burada topluyorum.
 
 ## Turing Complete
 
@@ -32,4 +32,8 @@ Turing Complete işlemcim ve 4 bit Verilog tasarımım.
 ### 4 bit
 
 Register, register bankası, ALU, veri yolu ve üst modül dosyaları [CPU_4bit](CPU_4bit/CPU_4bit/src) klasöründe. Gowin proje dosyası ve pin bağlantıları da bu sürümün içinde.
+
+### 8 bit
+
+[CPU_8bit](CPU_8bit/CPU_8bit/src) klasöründe 8 bit sürüm var. Bu sürümde dört register, ALU'nun iki girişini ayrı seçme ve işlem sonucunu register'a geri yazma bulunuyor. ALU'da toplama, çıkarma, AND ve OR işlemleri var. Kontrol sinyallerini dışarıdan veriyorum.
 
