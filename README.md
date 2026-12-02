@@ -1,14 +1,14 @@
 # Building a CPU: From Wires to Verilog
 
-This repo contains the CPU I built in Turing Complete and my 4-bit and 8-bit Verilog designs.
+This repo contains my CPU simulation in Turing Complete and my 4-bit and 8-bit Verilog designs.
 
 <img src="ppfoto.jpeg" alt="Me with my circuit on a breadboard" width="480">
 
-## Turing Complete
+## CPU simulation in Turing Complete
 
-An overview of the CPU, with the registers, ALU and condition logic marked.
+The registers, ALU and condition logic are marked in the overview below.
 
-<img src="Turing_complet_cpu/turing_full.png" alt="Overview of my CPU in Turing Complete" width="700">
+<img src="Turing_complet_cpu/turing_full.png" alt="Overview of my CPU simulation in Turing Complete" width="700">
 
 <details>
 <summary>A closer look at the parts</summary>
@@ -27,7 +27,7 @@ An overview of the CPU, with the registers, ALU and condition logic marked.
 
 </details>
 
-<img src="Turing_complet_cpu/conrad_ruse_olmak.jpeg" alt="Me with my Turing Complete design on screen" width="650">
+<img src="Turing_complet_cpu/conrad_ruse_olmak.jpeg" alt="Me with the CPU simulation on screen" width="650">
 
 ## Verilog
 
