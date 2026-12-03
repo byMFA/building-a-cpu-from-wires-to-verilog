@@ -4,6 +4,8 @@ This repo contains my CPU simulation in Turing Complete and my 4-bit and 8-bit V
 
 <img src="ppfoto.jpeg" alt="Me with my circuit on a breadboard" width="480">
 
+[My YouTube channel](https://www.youtube.com/@Mustafa_Furkan_Aktas)
+
 ## CPU simulation in Turing Complete
 
 The registers, ALU and condition logic are marked in the overview below.
